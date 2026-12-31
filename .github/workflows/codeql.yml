@@ -49,6 +49,6 @@ jobs:
         run: cmake -S . -B build -G Ninja -DSKYCUE_BUILD_TESTS=OFF -DCMAKE_BUILD_TYPE=Release -DCMAKE_CXX_COMPILER_LAUNCHER=
       - name: Build
         run: cmake --build build -j"$(nproc)"
-      - uses: github/codeql-action/analyze@33d7b85da1a04171e211befe2c739303b9a4c066 # v4.39.3
+      - uses: github/codeql-action/analyze@536ab0cf61cdc964bbc218ac93b5274e7c297b2c # v4.39.7
         with:
           category: /language:c-cpp
